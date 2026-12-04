@@ -29,3 +29,8 @@
 # Windows-only scripts are fine either way, but keep them LF for consistency
 # with the rest of the tree; PowerShell reads LF without complaint.
 *.ps1           text eol=lf
+
+# cmd.exe mis-parses batch files with LF endings (labels, multi-line blocks),
+# so batch files are the one exception to the LF rule.
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
